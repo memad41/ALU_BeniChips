@@ -18,9 +18,12 @@ module tt_um_alu (
 
     
   // All output pins must be assigned. If not used, assign to 0.
-    wire [2:0] A = ui_in[2:0];
-    wire [2:0] B = ui_in[5:3];
-    wire [1:0] opcode = ui_in[7:6];
+    wire [2:0] A;
+    assign A = ui_in[2:0];
+    wire [2:0] B;
+    assign B= ui_in[5:3];
+    wire [1:0] opcode;
+    assign opcode = ui_in[7:6];
 
     
     reg [3:0]  result;
@@ -33,6 +36,7 @@ module tt_um_alu (
     end
 
     assign uo_out [7:4] = 0;
+    assign uo_out [3:0] = result;
     assign uio_out = 8'b0;
     assign uio_eo = 8'b0;
     
