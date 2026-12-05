@@ -27,6 +27,7 @@ async def test_project(dut):
 
     # Set the input values you want to test
     dut.ui_in.value = 13
+    dut.uio_in.value = 30
 
 
     # Wait for one clock cycle to see the output values
