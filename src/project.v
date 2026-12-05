@@ -32,7 +32,7 @@ module tt_um_alu (
     else result = {1'b0, A & B};
     end
 
-    assign uo_out = {4'b0000,result};
+    assign uo_out [7:4] = 0;
     assign uio_out = 8'b0;
     assign uio_eo = 8'b0;
     
