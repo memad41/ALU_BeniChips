@@ -26,10 +26,10 @@ module tt_um_alu (
     reg [3:0]  result;
     always@(*) begin
         
-    if ( opcode == 2'b00) result  = {1'b0,A} + {1'b0,B};
-    else if ( opcode == 2'b01) result = {1'b0,A} - {1'b0,B};
-    else if (opcode == 2'b10) result = {1'b0, A | B};
-    else result = {1'b0, A & B};
+        if ( opcode == 2'b00) result  = A + B;
+        else if ( opcode == 2'b01) result = A - B;
+    else if (opcode == 2'b10) result = A | B;
+    else result = A & B;
     end
 
     assign uo_out [7:4] = 0;
