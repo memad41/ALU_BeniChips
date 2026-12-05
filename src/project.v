@@ -16,6 +16,7 @@ module tt_um_alu (
     input  wire       rst_n     // reset_n - low to reset
 );
 
+    
   // All output pins must be assigned. If not used, assign to 0.
     wire [2:0] A = wire ui_in[2:0];
     wire [2:0] B = wire ui_in[5:3];
@@ -32,9 +33,10 @@ module tt_um_alu (
     end
 
     assign uo_out = {4'b0000,result};
-
+    assign uio_out = 8'b0;
+    assign uio_eo = 8'b0;
     
   // List all unused inputs to prevent warnings
-    wire _unused = &{ena, clk, rst_n, uio_out,uio_in, uio_eo};
+        wire _unused = &{ena, clk, rst_n,uio_in ,1'b0};
 
 endmodule
