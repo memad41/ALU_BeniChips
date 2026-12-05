@@ -35,6 +35,6 @@ module tt_um_alu (
 
     
   // List all unused inputs to prevent warnings
-    wire _unused = &{ena, clk, rst_n, 1'b0, uio_out, uio_eo};
+    wire _unused = &{ena, clk, rst_n, uio_out, uio_eo};
 
 endmodule
